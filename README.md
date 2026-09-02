@@ -7,8 +7,8 @@
 </div>
 
 <div align="center">
-  <a href="https://anas-portfolio-rho.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  <a href="https://anas-portfolio-77b.pages.dev">
+    <img src="https://img.shields.io/badge/Portfolio-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/muhammad-anas-nawaz-9730a8287/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -304,7 +304,7 @@ const anas: Developer = {
 
 <br/>
 
-<a href="https://anas-portfolio-rho.vercel.app/">
+<a href="https://anas-portfolio-77b.pages.dev">
   <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-6366F1?style=for-the-badge" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/muhammad-anas-nawaz-9730a8287/">
