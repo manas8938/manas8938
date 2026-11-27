@@ -103,6 +103,28 @@ const anas: Developer = {
 
 ## 🚀 Featured Projects
 
+### 🏆 MIKNAZ: Saudi Fintech Voucher Platform
+
+> **Production-live geofenced voucher platform for the Saudi market, owned end to end across five milestones**
+
+| Feature | Details |
+|:--------|:--------|
+| 🗺️ **Geofenced voucher racing** | Users claim vouchers within a GPS radius, with GPS anti-spoofing |
+| ⚡ **Zero double-claims** | Redis Lua atomic locks plus PostgreSQL row locking keep claims transaction-safe under concurrency |
+| 📱 **Flutter app** | iOS and Android, full RTL Arabic/English |
+| 🏪 **Two React dashboards** | Vendor dashboard and admin panel (vendor governance, KYC review, audit logs) |
+| 💳 **Payments** | Strategy-pattern layer for card, Apple Pay and STC Pay across two gateways (Moyasar, Tap), HMAC webhook verification, idempotent status handling |
+| 🧾 **E-invoicing** | ZATCA-compliant e-invoicing |
+| 🔐 **Security** | IDOR, CSRF and brute-force hardening: JWT blacklisting, per-identity rate limits, CSPRNG OTPs, AES-256-GCM; closed a Cloudflare origin-bypass gap |
+| 📊 **Load tested** | 200 concurrent users: 152 ms p95, 52.1 req/s, zero errors |
+| 🧪 **Testing** | 200+ automated tests; audited all four codebases before launch |
+| ☁️ **Operations** | Oracle Cloud Jeddah, PM2, Nginx/SSL, Cloudflare CDN, Sentry |
+| 📋 **Docs** | 4,911-line OpenAPI spec and handover runbook |
+
+**Stack:** `Flutter` `NestJS` `PostgreSQL` `Redis` `React` `TypeScript` `Oracle Cloud` `Cloudflare` `Sentry` `Resend` `Cloudinary` `k6`
+
+---
+
 ### 🛒 Jutt Mart: E-Commerce Platform (Pre-launch)
 
 > **Next.js storefront, admin panel and NestJS API for the Pakistan market, built end to end from direct client requirements**
@@ -133,28 +155,6 @@ const anas: Developer = {
 | 🏗️ **Infrastructure** | Self-hosted Docker stack (PostgreSQL, GoTrue auth, NestJS) on Oracle Cloud, replacing managed Supabase |
 
 **Stack:** `React` `NestJS` `PostgreSQL` `Prisma` `Resend` `Cloudinary` `Docker` `Oracle Cloud`
-
----
-
-### 🏆 MIKNAZ: Saudi Fintech Voucher Platform
-
-> **Production-live geofenced voucher platform for the Saudi market, owned end to end across five milestones**
-
-| Feature | Details |
-|:--------|:--------|
-| 🗺️ **Geofenced voucher racing** | Users claim vouchers within a GPS radius, with GPS anti-spoofing |
-| ⚡ **Zero double-claims** | Redis Lua atomic locks plus PostgreSQL row locking keep claims transaction-safe under concurrency |
-| 📱 **Flutter app** | iOS and Android, full RTL Arabic/English |
-| 🏪 **Two React dashboards** | Vendor dashboard and admin panel (vendor governance, KYC review, audit logs) |
-| 💳 **Payments** | Strategy-pattern layer for card, Apple Pay and STC Pay across two gateways (Moyasar, Tap), HMAC webhook verification, idempotent status handling |
-| 🧾 **E-invoicing** | ZATCA-compliant e-invoicing |
-| 🔐 **Security** | IDOR, CSRF and brute-force hardening: JWT blacklisting, per-identity rate limits, CSPRNG OTPs, AES-256-GCM; closed a Cloudflare origin-bypass gap |
-| 📊 **Load tested** | 200 concurrent users: 152 ms p95, 52.1 req/s, zero errors |
-| 🧪 **Testing** | 200+ automated tests; audited all four codebases before launch |
-| ☁️ **Operations** | Oracle Cloud Jeddah, PM2, Nginx/SSL, Cloudflare CDN, Sentry |
-| 📋 **Docs** | 4,911-line OpenAPI spec and handover runbook |
-
-**Stack:** `Flutter` `NestJS` `PostgreSQL` `Redis` `React` `TypeScript` `Oracle Cloud` `Cloudflare` `Sentry` `Resend` `Cloudinary` `k6`
 
 ---
 
